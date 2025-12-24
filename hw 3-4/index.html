@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Список товаров</h1>
+
+<div class="filter">
+    <input type="number" id="minPrice" placeholder="Мин. цена">
+    <input type="number" id="maxPrice" placeholder="Макс. цена">
+    <button onclick="filterProducts()">Фильтровать</button>
+</div>
+
+<div id="products"></div>
+
+<hr>
+
+<h2>Добавить новый товар</h2>
+
+<!-- Форма добавления товара -->
+<form id="createForm">
+    <input type="text" id="title" placeholder="Название" required>
+    <input type="text" id="description" placeholder="Описание" required>
+    <input type="number" id="price" placeholder="Цена" required>
+    <button type="submit">Добавить товар</button>
+</form>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.product {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px 0;
+}
+.product img {
+    width: 100px;
+}
+button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.filter {
+    margin-bottom: 20px;
+}
